@@ -1,6 +1,6 @@
 {
   "name": "@apiclay/capacitor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ApiClay Client Apps SDK for Capacitor (Lovable / Ionic apps) — native CapacitorHttp transport, secure storage & attestation hooks.",
   "homepage": "https://apiclay.com",
   "repository": {
